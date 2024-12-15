@@ -9,3 +9,6 @@
 - perf: A code change that improves performance
 - test: Adding missing tests
 - chore: Changes to the build process or auxiliary tools and libraries such as documentation generation
+
+**Init command**
+- `commitizen init cz-conventional-changelog --save-dev --save-exact`
