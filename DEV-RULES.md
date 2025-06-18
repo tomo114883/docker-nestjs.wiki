@@ -12,6 +12,3 @@
 
 **Init command**
 - `commitizen init cz-conventional-changelog --save-dev --save-exact`
-
-
-a
